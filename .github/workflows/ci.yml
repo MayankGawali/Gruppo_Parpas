@@ -1,0 +1,31 @@
+name: CI
+
+on:
+  push:
+    branches: [main, "maintenance/**"]
+  pull_request:
+    branches: [main]
+
+permissions:
+  contents: read
+
+jobs:
+  validate-static-site:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+      - name: Verify HTML structure and external link security
+        run: |
+          node -e '
+            const fs = require("fs");
+            const html = fs.readFileSync("index.html", "utf8");
+            const blankLinks = [...html.matchAll(/<a\b[^>]*target="_blank"[^>]*>/g)];
+            if (blankLinks.length === 0) throw new Error("Expected machine catalog links");
+            const unsafe = blankLinks.filter(m => !m[0].includes("rel=\"noopener noreferrer\""));
+            if (unsafe.length > 0) throw new Error("Missing rel=noopener noreferrer on " + unsafe.length + " links");
+            if (!html.includes("id=\"no-results-banner\"")) throw new Error("Missing empty-state banner");
+            console.log("Verified", blankLinks.length, "external links and catalog controls.");
+          '

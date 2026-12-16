@@ -252,7 +252,7 @@
         <div class="row mb-2">
             <div class="col-12">
                 <!-- Removed inline style, added btn-show-all class -->
-                <button class="btn filter-btn btn-show-all active px-4" data-filter="all">SHOW ALL MACHINES</button>
+                <button type="button" class="btn filter-btn btn-show-all active px-4" data-filter="all" aria-pressed="true">SHOW ALL MACHINES</button>
             </div>
         </div>
         <div class="row align-items-end g-3">
@@ -261,27 +261,27 @@
                     <div class="col-md-6 mb-2">
                         <span class="filter-group-label">Horizontal Milling</span>
                         <div class="d-flex flex-wrap gap-1">
-                            <button class="btn filter-btn" data-filter="boring">Boring machine</button>
-                            <button class="btn filter-btn" data-filter="mov-col">Moving column</button>
-                            <button class="btn filter-btn" data-filter="mc-fixed">MC & Fixed table</button>
-                            <button class="btn filter-btn" data-filter="horiz-multi">Multi-axis</button>
-                            <button class="btn filter-btn" data-filter="blisk">Blisk/blade</button>
+                            <button type="button" class="btn filter-btn" data-filter="boring" aria-pressed="false">Boring machine</button>
+                            <button type="button" class="btn filter-btn" data-filter="mov-col" aria-pressed="false">Moving column</button>
+                            <button type="button" class="btn filter-btn" data-filter="mc-fixed" aria-pressed="false">MC &amp; Fixed table</button>
+                            <button type="button" class="btn filter-btn" data-filter="horiz-multi" aria-pressed="false">Multi-axis</button>
+                            <button type="button" class="btn filter-btn" data-filter="blisk" aria-pressed="false">Blisk/blade</button>
                         </div>
                     </div>
                     <div class="col-md-6 mb-2">
                         <span class="filter-group-label">Vertical Milling</span>
                         <div class="d-flex flex-wrap gap-1">
-                            <button class="btn filter-btn" data-filter="gantry">Gantry</button>
-                            <button class="btn filter-btn" data-filter="fixed-portal">Fixed portal & MT</button>
-                            <button class="btn filter-btn" data-filter="vert-multi">Multi-axis</button>
+                            <button type="button" class="btn filter-btn" data-filter="gantry" aria-pressed="false">Gantry</button>
+                            <button type="button" class="btn filter-btn" data-filter="fixed-portal" aria-pressed="false">Fixed portal &amp; MT</button>
+                            <button type="button" class="btn filter-btn" data-filter="vert-multi" aria-pressed="false">Multi-axis</button>
                         </div>
                     </div>
                 </div>
             </div>
             <div class="col-lg-3 mb-2">
                 <div class="input-group">
-                    <span class="input-group-text bg-white border-end-0"><i class="bi bi-search"></i></span>
-                    <input type="text" class="form-control search-box border-start-0" id="machine-search" placeholder="Search machine...">
+                    <span class="input-group-text bg-white border-end-0"><i class="bi bi-search" aria-hidden="true"></i></span>
+                    <input type="search" class="form-control search-box border-start-0" id="machine-search" placeholder="Search machine..." aria-label="Search machine models">
                 </div>
             </div>
         </div>
@@ -305,7 +305,7 @@
             <div class="row row-cols-1 row-cols-md-2 row-cols-lg-3 g-4">
                 <!-- INVAR -->
                 <div class="col machine-col" data-name="invar">
-                    <a href="https://gruppoparpas.com/en/products/invar/" class="card-link" target="_blank"><div class="machine-card"><div class="card-img-wrapper"><img src="https://gruppoparpas.com/wp-content/uploads/2022/10/invar-small.png" class="card-img-top" alt="Invar" onerror="handleImageError(this, 'INVAR')"><div class="img-fallback"><i class="bi bi-image fs-1"></i><p>INVAR</p></div></div><div class="card-body"><h5 class="card-title">INVAR</h5><p class="card-text-muted">Horizontal Boring Mill (Thermally Stable).</p><div class="sales-pitch">"Market leader for thermal stability."</div></div></div></a>
+                    <a href="https://gruppoparpas.com/en/products/invar/" class="card-link" target="_blank" rel="noopener noreferrer"><div class="machine-card"><div class="card-img-wrapper"><img src="https://gruppoparpas.com/wp-content/uploads/2022/10/invar-small.png" class="card-img-top" alt="Invar" onerror="handleImageError(this, 'INVAR')"><div class="img-fallback"><i class="bi bi-image fs-1"></i><p>INVAR</p></div></div><div class="card-body"><h5 class="card-title">INVAR</h5><p class="card-text-muted">Horizontal Boring Mill (Thermally Stable).</p><div class="sales-pitch">"Market leader for thermal stability."</div></div></div></a>
                 </div>
             </div>
         </div>
@@ -316,27 +316,27 @@
             <div class="row row-cols-1 row-cols-md-2 row-cols-lg-3 g-4">
                 <!-- FORMULA -->
                 <div class="col machine-col" data-name="formula">
-                    <a href="https://gruppoparpas.com/en/products/formula/" class="card-link" target="_blank"><div class="machine-card"><div class="card-img-wrapper"><img src="https://gruppoparpas.com/wp-content/uploads/2025/04/FORMULA_2025.webp" class="card-img-top" alt="Formula" onerror="handleImageError(this, 'FORMULA')"><div class="img-fallback"><i class="bi bi-image fs-1"></i><p>FORMULA</p></div></div><div class="card-body"><h5 class="card-title">FORMULA</h5><p class="card-text-muted">Moving Column with TTM Thermal Tuning.</p></div></div></a>
+                    <a href="https://gruppoparpas.com/en/products/formula/" class="card-link" target="_blank" rel="noopener noreferrer"><div class="machine-card"><div class="card-img-wrapper"><img src="https://gruppoparpas.com/wp-content/uploads/2025/04/FORMULA_2025.webp" class="card-img-top" alt="Formula" onerror="handleImageError(this, 'FORMULA')"><div class="img-fallback"><i class="bi bi-image fs-1"></i><p>FORMULA</p></div></div><div class="card-body"><h5 class="card-title">FORMULA</h5><p class="card-text-muted">Moving Column with TTM Thermal Tuning.</p></div></div></a>
                 </div>
                 <!-- DINAMIKA -->
                 <div class="col machine-col" data-name="dinamika">
-                    <a href="https://gruppoparpas.com/en/products/dinamika/" class="card-link" target="_blank"><div class="machine-card"><div class="card-img-wrapper"><img src="https://gruppoparpas.com/wp-content/uploads/2025/04/DINAMIKA_2025.webp" class="card-img-top" alt="Dinamika" onerror="handleImageError(this, 'DINAMIKA')"><div class="img-fallback"><i class="bi bi-image fs-1"></i><p>DINAMIKA</p></div></div><div class="card-body"><h5 class="card-title">DINAMIKA</h5><p class="card-text-muted">High-dynamic floor borer.</p></div></div></a>
+                    <a href="https://gruppoparpas.com/en/products/dinamika/" class="card-link" target="_blank" rel="noopener noreferrer"><div class="machine-card"><div class="card-img-wrapper"><img src="https://gruppoparpas.com/wp-content/uploads/2025/04/DINAMIKA_2025.webp" class="card-img-top" alt="Dinamika" onerror="handleImageError(this, 'DINAMIKA')"><div class="img-fallback"><i class="bi bi-image fs-1"></i><p>DINAMIKA</p></div></div><div class="card-body"><h5 class="card-title">DINAMIKA</h5><p class="card-text-muted">High-dynamic floor borer.</p></div></div></a>
                 </div>
                 <!-- ELECTRA -->
                 <div class="col machine-col" data-name="electra">
-                    <a href="https://gruppoparpas.com/en/products/electra/" class="card-link" target="_blank"><div class="machine-card"><div class="card-img-wrapper"><img src="https://gruppoparpas.com/wp-content/uploads/2025/04/ELECTRA_2025.webp" class="card-img-top" alt="Electra" onerror="handleImageError(this, 'ELECTRA')"><div class="img-fallback"><i class="bi bi-image fs-1"></i><p>ELECTRA</p></div></div><div class="card-body"><h5 class="card-title">ELECTRA</h5><p class="card-text-muted">Floor borer with "Box-in-Box" design.</p></div></div></a>
+                    <a href="https://gruppoparpas.com/en/products/electra/" class="card-link" target="_blank" rel="noopener noreferrer"><div class="machine-card"><div class="card-img-wrapper"><img src="https://gruppoparpas.com/wp-content/uploads/2025/04/ELECTRA_2025.webp" class="card-img-top" alt="Electra" onerror="handleImageError(this, 'ELECTRA')"><div class="img-fallback"><i class="bi bi-image fs-1"></i><p>ELECTRA</p></div></div><div class="card-body"><h5 class="card-title">ELECTRA</h5><p class="card-text-muted">Floor borer with "Box-in-Box" design.</p></div></div></a>
                 </div>
                 <!-- MANTA -->
                 <div class="col machine-col" data-name="manta">
-                    <a href="https://gruppoparpas.com/en/products/manta/" class="card-link" target="_blank"><div class="machine-card"><div class="card-img-wrapper"><img src="https://gruppoparpas.com/wp-content/uploads/2022/10/MANTA_2025.webp" class="card-img-top" alt="Manta" onerror="handleImageError(this, 'MANTA')"><div class="img-fallback"><i class="bi bi-image fs-1"></i><p>MANTA</p></div></div><div class="card-body"><h5 class="card-title">MANTA</h5><p class="card-text-muted">Large Milling Center.</p></div></div></a>
+                    <a href="https://gruppoparpas.com/en/products/manta/" class="card-link" target="_blank" rel="noopener noreferrer"><div class="machine-card"><div class="card-img-wrapper"><img src="https://gruppoparpas.com/wp-content/uploads/2022/10/MANTA_2025.webp" class="card-img-top" alt="Manta" onerror="handleImageError(this, 'MANTA')"><div class="img-fallback"><i class="bi bi-image fs-1"></i><p>MANTA</p></div></div><div class="card-body"><h5 class="card-title">MANTA</h5><p class="card-text-muted">Large Milling Center.</p></div></div></a>
                 </div>
                 <!-- ML 200 -->
                 <div class="col machine-col" data-name="ml 200">
-                    <a href="https://gruppoparpas.com/en/products/ml-200/" class="card-link" target="_blank"><div class="machine-card"><div class="card-img-wrapper"><img src="https://gruppoparpas.com/wp-content/uploads/2022/10/ml200-small.png" class="card-img-top" alt="ML 200" onerror="handleImageError(this, 'ML 200')"><div class="img-fallback"><i class="bi bi-image fs-1"></i><p>ML 200</p></div></div><div class="card-body"><h5 class="card-title">ML 200</h5><p class="card-text-muted">Moving Column Milling Center.</p></div></div></a>
+                    <a href="https://gruppoparpas.com/en/products/ml-200/" class="card-link" target="_blank" rel="noopener noreferrer"><div class="machine-card"><div class="card-img-wrapper"><img src="https://gruppoparpas.com/wp-content/uploads/2022/10/ml200-small.png" class="card-img-top" alt="ML 200" onerror="handleImageError(this, 'ML 200')"><div class="img-fallback"><i class="bi bi-image fs-1"></i><p>ML 200</p></div></div><div class="card-body"><h5 class="card-title">ML 200</h5><p class="card-text-muted">Moving Column Milling Center.</p></div></div></a>
                 </div>
                 <!-- ML 120 -->
                 <div class="col machine-col" data-name="ml 120">
-                    <a href="https://gruppoparpas.com/en/products/ml-120/" class="card-link" target="_blank"><div class="machine-card"><div class="card-img-wrapper"><img src="https://gruppoparpas.com/wp-content/uploads/2022/10/ml120-small.png" class="card-img-top" alt="ML 120" onerror="handleImageError(this, 'ML 120')"><div class="img-fallback"><i class="bi bi-image fs-1"></i><p>ML 120</p></div></div><div class="card-body"><h5 class="card-title">ML 120</h5><p class="card-text-muted">Compact Moving Column.</p></div></div></a>
+                    <a href="https://gruppoparpas.com/en/products/ml-120/" class="card-link" target="_blank" rel="noopener noreferrer"><div class="machine-card"><div class="card-img-wrapper"><img src="https://gruppoparpas.com/wp-content/uploads/2022/10/ml120-small.png" class="card-img-top" alt="ML 120" onerror="handleImageError(this, 'ML 120')"><div class="img-fallback"><i class="bi bi-image fs-1"></i><p>ML 120</p></div></div><div class="card-body"><h5 class="card-title">ML 120</h5><p class="card-text-muted">Compact Moving Column.</p></div></div></a>
                 </div>
             </div>
         </div>
@@ -347,11 +347,11 @@
             <div class="row row-cols-1 row-cols-md-2 row-cols-lg-3 g-4">
                 <!-- SHARK -->
                 <div class="col machine-col" data-name="shark">
-                    <a href="https://gruppoparpas.com/en/products/speedliner-2/" class="card-link" target="_blank"><div class="machine-card"><div class="card-img-wrapper"><img src="https://gruppoparpas.com/wp-content/uploads/2022/10/SHARK_2025.webp" class="card-img-top" alt="Shark" onerror="handleImageError(this, 'SHARK')"><div class="img-fallback"><i class="bi bi-image fs-1"></i><p>SHARK</p></div></div><div class="card-body"><h5 class="card-title">SHARK</h5><p class="card-text-muted">Compact Moving Column (Fixed Bed).</p></div></div></a>
+                    <a href="https://gruppoparpas.com/en/products/speedliner-2/" class="card-link" target="_blank" rel="noopener noreferrer"><div class="machine-card"><div class="card-img-wrapper"><img src="https://gruppoparpas.com/wp-content/uploads/2022/10/SHARK_2025.webp" class="card-img-top" alt="Shark" onerror="handleImageError(this, 'SHARK')"><div class="img-fallback"><i class="bi bi-image fs-1"></i><p>SHARK</p></div></div><div class="card-body"><h5 class="card-title">SHARK</h5><p class="card-text-muted">Compact Moving Column (Fixed Bed).</p></div></div></a>
                 </div>
                 <!-- SHARK ONE -->
                 <div class="col machine-col" data-name="shark one">
-                    <a href="https://gruppoparpas.com/en/products/shark-one/" class="card-link" target="_blank"><div class="machine-card"><div class="card-img-wrapper"><img src="https://gruppoparpas.com/wp-content/uploads/2025/08/SHARK-ONE.webp" class="card-img-top" alt="Shark One" onerror="handleImageError(this, 'SHARK ONE')"><div class="img-fallback"><i class="bi bi-image fs-1"></i><p>SHARK ONE</p></div></div><div class="card-body"><h5 class="card-title">SHARK ONE</h5><p class="card-text-muted">High Dynamics Moving Column.</p></div></div></a>
+                    <a href="https://gruppoparpas.com/en/products/shark-one/" class="card-link" target="_blank" rel="noopener noreferrer"><div class="machine-card"><div class="card-img-wrapper"><img src="https://gruppoparpas.com/wp-content/uploads/2025/08/SHARK-ONE.webp" class="card-img-top" alt="Shark One" onerror="handleImageError(this, 'SHARK ONE')"><div class="img-fallback"><i class="bi bi-image fs-1"></i><p>SHARK ONE</p></div></div><div class="card-body"><h5 class="card-title">SHARK ONE</h5><p class="card-text-muted">High Dynamics Moving Column.</p></div></div></a>
                 </div>
             </div>
         </div>
@@ -362,19 +362,19 @@
             <div class="row row-cols-1 row-cols-md-2 row-cols-lg-3 g-4">
                 <!-- THS 100 -->
                 <div class="col machine-col" data-name="ths 100">
-                    <a href="https://gruppoparpas.com/en/products/ths-100/" class="card-link" target="_blank"><div class="machine-card"><div class="card-img-wrapper"><img src="https://gruppoparpas.com/wp-content/uploads/2025/04/THS100_2025.webp" class="card-img-top" alt="THS 100" onerror="handleImageError(this, 'THS 100')"><div class="img-fallback"><i class="bi bi-image fs-1"></i><p>THS 100</p></div></div><div class="card-body"><h5 class="card-title">THS 100</h5><p class="card-text-muted">T-Type Moving Column Center.</p></div></div></a>
+                    <a href="https://gruppoparpas.com/en/products/ths-100/" class="card-link" target="_blank" rel="noopener noreferrer"><div class="machine-card"><div class="card-img-wrapper"><img src="https://gruppoparpas.com/wp-content/uploads/2025/04/THS100_2025.webp" class="card-img-top" alt="THS 100" onerror="handleImageError(this, 'THS 100')"><div class="img-fallback"><i class="bi bi-image fs-1"></i><p>THS 100</p></div></div><div class="card-body"><h5 class="card-title">THS 100</h5><p class="card-text-muted">T-Type Moving Column Center.</p></div></div></a>
                 </div>
                 <!-- THS 120 -->
                 <div class="col machine-col" data-name="ths 120">
-                    <a href="https://gruppoparpas.com/en/products/ths-120/" class="card-link" target="_blank"><div class="machine-card"><div class="card-img-wrapper"><img src="https://gruppoparpas.com/wp-content/uploads/2022/10/THS120_2025.webp" class="card-img-top" alt="THS 120" onerror="handleImageError(this, 'THS 120')"><div class="img-fallback"><i class="bi bi-image fs-1"></i><p>THS 120</p></div></div><div class="card-body"><h5 class="card-title">THS 120</h5><p class="card-text-muted">Larger T-Type Center.</p></div></div></a>
+                    <a href="https://gruppoparpas.com/en/products/ths-120/" class="card-link" target="_blank" rel="noopener noreferrer"><div class="machine-card"><div class="card-img-wrapper"><img src="https://gruppoparpas.com/wp-content/uploads/2022/10/THS120_2025.webp" class="card-img-top" alt="THS 120" onerror="handleImageError(this, 'THS 120')"><div class="img-fallback"><i class="bi bi-image fs-1"></i><p>THS 120</p></div></div><div class="card-body"><h5 class="card-title">THS 120</h5><p class="card-text-muted">Larger T-Type Center.</p></div></div></a>
                 </div>
                 <!-- TWIN -->
                 <div class="col machine-col" data-name="twin">
-                    <a href="https://gruppoparpas.com/en/products/twin/" class="card-link" target="_blank"><div class="machine-card"><div class="card-img-wrapper"><img src="https://gruppoparpas.com/wp-content/uploads/2022/10/twin-small.png" class="card-img-top" alt="Twin" onerror="handleImageError(this, 'TWIN')"><div class="img-fallback"><i class="bi bi-image fs-1"></i><p>TWIN</p></div></div><div class="card-body"><h5 class="card-title">TWIN</h5><p class="card-text-muted">Double Spindle Machining Center.</p></div></div></a>
+                    <a href="https://gruppoparpas.com/en/products/twin/" class="card-link" target="_blank" rel="noopener noreferrer"><div class="machine-card"><div class="card-img-wrapper"><img src="https://gruppoparpas.com/wp-content/uploads/2022/10/twin-small.png" class="card-img-top" alt="Twin" onerror="handleImageError(this, 'TWIN')"><div class="img-fallback"><i class="bi bi-image fs-1"></i><p>TWIN</p></div></div><div class="card-body"><h5 class="card-title">TWIN</h5><p class="card-text-muted">Double Spindle Machining Center.</p></div></div></a>
                 </div>
                 <!-- DRONEX -->
                 <div class="col machine-col" data-name="dronex">
-                    <a href="https://gruppoparpas.com/en/products/dronex/" class="card-link" target="_blank"><div class="machine-card"><div class="card-img-wrapper"><img src="https://gruppoparpas.com/wp-content/uploads/2022/10/DRONEX_2025.webp" class="card-img-top" alt="Dronex" onerror="handleImageError(this, 'DRONEX')"><div class="img-fallback"><i class="bi bi-image fs-1"></i><p>DRONEX</p></div></div><div class="card-body"><h5 class="card-title">DRONEX</h5><p class="card-text-muted">Advanced Automation Solution.</p></div></div></a>
+                    <a href="https://gruppoparpas.com/en/products/dronex/" class="card-link" target="_blank" rel="noopener noreferrer"><div class="machine-card"><div class="card-img-wrapper"><img src="https://gruppoparpas.com/wp-content/uploads/2022/10/DRONEX_2025.webp" class="card-img-top" alt="Dronex" onerror="handleImageError(this, 'DRONEX')"><div class="img-fallback"><i class="bi bi-image fs-1"></i><p>DRONEX</p></div></div><div class="card-body"><h5 class="card-title">DRONEX</h5><p class="card-text-muted">Advanced Automation Solution.</p></div></div></a>
                 </div>
             </div>
         </div>
@@ -385,15 +385,15 @@
             <div class="row row-cols-1 row-cols-md-2 row-cols-lg-3 g-4">
                 <!-- UNIKA BLADE -->
                 <div class="col machine-col" data-name="unika blade">
-                    <a href="https://gruppoparpas.com/en/products/unika-blade/" class="card-link" target="_blank"><div class="machine-card"><div class="card-img-wrapper"><img src="https://gruppoparpas.com/wp-content/uploads/2022/10/UNIKA-BLADE_2025.webp" class="card-img-top" alt="Unika Blade" onerror="handleImageError(this, 'UNIKA BLADE')"><div class="img-fallback"><i class="bi bi-image fs-1"></i><p>UNIKA BLADE</p></div></div><div class="card-body"><h5 class="card-title">UNIKA BLADE</h5><p class="card-text-muted">Turbine Blade Specialist.</p></div></div></a>
+                    <a href="https://gruppoparpas.com/en/products/unika-blade/" class="card-link" target="_blank" rel="noopener noreferrer"><div class="machine-card"><div class="card-img-wrapper"><img src="https://gruppoparpas.com/wp-content/uploads/2022/10/UNIKA-BLADE_2025.webp" class="card-img-top" alt="Unika Blade" onerror="handleImageError(this, 'UNIKA BLADE')"><div class="img-fallback"><i class="bi bi-image fs-1"></i><p>UNIKA BLADE</p></div></div><div class="card-body"><h5 class="card-title">UNIKA BLADE</h5><p class="card-text-muted">Turbine Blade Specialist.</p></div></div></a>
                 </div>
                 <!-- UNIKA BLISK -->
                 <div class="col machine-col" data-name="unika blisk">
-                    <a href="https://gruppoparpas.com/en/products/unika-blisk/" class="card-link" target="_blank"><div class="machine-card"><div class="card-img-wrapper"><img src="https://gruppoparpas.com/wp-content/uploads/2022/10/unika-blisk-small.png" class="card-img-top" alt="Unika Blisk" onerror="handleImageError(this, 'UNIKA BLISK')"><div class="img-fallback"><i class="bi bi-image fs-1"></i><p>UNIKA BLISK</p></div></div><div class="card-body"><h5 class="card-title">UNIKA BLISK</h5><p class="card-text-muted">Integrated Blisk Machining.</p></div></div></a>
+                    <a href="https://gruppoparpas.com/en/products/unika-blisk/" class="card-link" target="_blank" rel="noopener noreferrer"><div class="machine-card"><div class="card-img-wrapper"><img src="https://gruppoparpas.com/wp-content/uploads/2022/10/unika-blisk-small.png" class="card-img-top" alt="Unika Blisk" onerror="handleImageError(this, 'UNIKA BLISK')"><div class="img-fallback"><i class="bi bi-image fs-1"></i><p>UNIKA BLISK</p></div></div><div class="card-body"><h5 class="card-title">UNIKA BLISK</h5><p class="card-text-muted">Integrated Blisk Machining.</p></div></div></a>
                 </div>
                 <!-- UNIKA MECH -->
                 <div class="col machine-col" data-name="unika mech">
-                    <a href="https://gruppoparpas.com/en/products/unika-mech/" class="card-link" target="_blank"><div class="machine-card"><div class="card-img-wrapper"><img src="https://gruppoparpas.com/wp-content/uploads/2022/10/unika-mech-small.png" class="card-img-top" alt="Unika Mech" onerror="handleImageError(this, 'UNIKA MECH')"><div class="img-fallback"><i class="bi bi-image fs-1"></i><p>UNIKA MECH</p></div></div><div class="card-body"><h5 class="card-title">UNIKA MECH</h5><p class="card-text-muted">High-precision mechanical parts.</p></div></div></a>
+                    <a href="https://gruppoparpas.com/en/products/unika-mech/" class="card-link" target="_blank" rel="noopener noreferrer"><div class="machine-card"><div class="card-img-wrapper"><img src="https://gruppoparpas.com/wp-content/uploads/2022/10/unika-mech-small.png" class="card-img-top" alt="Unika Mech" onerror="handleImageError(this, 'UNIKA MECH')"><div class="img-fallback"><i class="bi bi-image fs-1"></i><p>UNIKA MECH</p></div></div><div class="card-body"><h5 class="card-title">UNIKA MECH</h5><p class="card-text-muted">High-precision mechanical parts.</p></div></div></a>
                 </div>
             </div>
         </div>
@@ -414,31 +414,31 @@
             <div class="row row-cols-1 row-cols-md-2 row-cols-lg-3 g-4">
                 <!-- AERO -->
                 <div class="col machine-col" data-name="aero">
-                    <a href="https://gruppoparpas.com/en/products/aero/" class="card-link" target="_blank"><div class="machine-card"><div class="card-img-wrapper"><img src="https://gruppoparpas.com/wp-content/uploads/2022/10/AERO_2025.webp" class="card-img-top" alt="Aero" onerror="handleImageError(this, 'AERO')"><div class="img-fallback"><i class="bi bi-image fs-1"></i><p>AERO</p></div></div><div class="card-body"><h5 class="card-title">AERO</h5><p class="card-text-muted">Massive Gantry for structural parts.</p></div></div></a>
+                    <a href="https://gruppoparpas.com/en/products/aero/" class="card-link" target="_blank" rel="noopener noreferrer"><div class="machine-card"><div class="card-img-wrapper"><img src="https://gruppoparpas.com/wp-content/uploads/2022/10/AERO_2025.webp" class="card-img-top" alt="Aero" onerror="handleImageError(this, 'AERO')"><div class="img-fallback"><i class="bi bi-image fs-1"></i><p>AERO</p></div></div><div class="card-body"><h5 class="card-title">AERO</h5><p class="card-text-muted">Massive Gantry for structural parts.</p></div></div></a>
                 </div>
                 <!-- XS -->
                 <div class="col machine-col" data-name="xs">
-                    <a href="https://gruppoparpas.com/en/products/xs/" class="card-link" target="_blank"><div class="machine-card"><div class="card-img-wrapper"><img src="https://gruppoparpas.com/wp-content/uploads/2022/10/XS_2025.webp" class="card-img-top" alt="XS" onerror="handleImageError(this, 'XS')"><div class="img-fallback"><i class="bi bi-image fs-1"></i><p>XS</p></div></div><div class="card-body"><h5 class="card-title">XS</h5><p class="card-text-muted">Heavy-duty Gantry for Titanium.</p></div></div></a>
+                    <a href="https://gruppoparpas.com/en/products/xs/" class="card-link" target="_blank" rel="noopener noreferrer"><div class="machine-card"><div class="card-img-wrapper"><img src="https://gruppoparpas.com/wp-content/uploads/2022/10/XS_2025.webp" class="card-img-top" alt="XS" onerror="handleImageError(this, 'XS')"><div class="img-fallback"><i class="bi bi-image fs-1"></i><p>XS</p></div></div><div class="card-body"><h5 class="card-title">XS</h5><p class="card-text-muted">Heavy-duty Gantry for Titanium.</p></div></div></a>
                 </div>
                 <!-- SPEEDLINER -->
                 <div class="col machine-col" data-name="speedliner">
-                    <a href="https://gruppoparpas.com/en/products/speedliner/" class="card-link" target="_blank"><div class="machine-card"><div class="card-img-wrapper"><img src="https://gruppoparpas.com/wp-content/uploads/2022/06/SPD_2025.webp" class="card-img-top" alt="Speedliner" onerror="handleImageError(this, 'SPEEDLINER')"><div class="img-fallback"><i class="bi bi-image fs-1"></i><p>SPEEDLINER</p></div></div><div class="card-body"><h5 class="card-title">SPEEDLINER</h5><p class="card-text-muted">High-dynamic gantry for finishing.</p></div></div></a>
+                    <a href="https://gruppoparpas.com/en/products/speedliner/" class="card-link" target="_blank" rel="noopener noreferrer"><div class="machine-card"><div class="card-img-wrapper"><img src="https://gruppoparpas.com/wp-content/uploads/2022/06/SPD_2025.webp" class="card-img-top" alt="Speedliner" onerror="handleImageError(this, 'SPEEDLINER')"><div class="img-fallback"><i class="bi bi-image fs-1"></i><p>SPEEDLINER</p></div></div><div class="card-body"><h5 class="card-title">SPEEDLINER</h5><p class="card-text-muted">High-dynamic gantry for finishing.</p></div></div></a>
                 </div>
                 <!-- DIAMOND 30 -->
                 <div class="col machine-col" data-name="diamond 30">
-                    <a href="https://gruppoparpas.com/en/products/diamond-linear-30/" class="card-link" target="_blank"><div class="machine-card"><div class="card-img-wrapper"><img src="https://gruppoparpas.com/wp-content/uploads/2022/08/DIA-30_2025.webp" class="card-img-top" alt="Diamond 30" onerror="handleImageError(this, 'DIAMOND 30')"><div class="img-fallback"><i class="bi bi-image fs-1"></i><p>DIAMOND 30</p></div></div><div class="card-body"><h5 class="card-title">DIAMOND 30</h5><p class="card-text-muted">Monobloc Gantry (Linear option).</p></div></div></a>
+                    <a href="https://gruppoparpas.com/en/products/diamond-linear-30/" class="card-link" target="_blank" rel="noopener noreferrer"><div class="machine-card"><div class="card-img-wrapper"><img src="https://gruppoparpas.com/wp-content/uploads/2022/08/DIA-30_2025.webp" class="card-img-top" alt="Diamond 30" onerror="handleImageError(this, 'DIAMOND 30')"><div class="img-fallback"><i class="bi bi-image fs-1"></i><p>DIAMOND 30</p></div></div><div class="card-body"><h5 class="card-title">DIAMOND 30</h5><p class="card-text-muted">Monobloc Gantry (Linear option).</p></div></div></a>
                 </div>
                 <!-- DIAMOND 15 -->
                 <div class="col machine-col" data-name="diamond 15">
-                    <a href="https://gruppoparpas.com/en/products/diamond-linear-15/" class="card-link" target="_blank"><div class="machine-card"><div class="card-img-wrapper"><img src="https://gruppoparpas.com/wp-content/uploads/2022/08/DIA-15_2025.webp" class="card-img-top" alt="Diamond 15" onerror="handleImageError(this, 'DIAMOND 15')"><div class="img-fallback"><i class="bi bi-image fs-1"></i><p>DIAMOND 15</p></div></div><div class="card-body"><h5 class="card-title">DIAMOND 15</h5><p class="card-text-muted">Medium-size Gantry Center.</p></div></div></a>
+                    <a href="https://gruppoparpas.com/en/products/diamond-linear-15/" class="card-link" target="_blank" rel="noopener noreferrer"><div class="machine-card"><div class="card-img-wrapper"><img src="https://gruppoparpas.com/wp-content/uploads/2022/08/DIA-15_2025.webp" class="card-img-top" alt="Diamond 15" onerror="handleImageError(this, 'DIAMOND 15')"><div class="img-fallback"><i class="bi bi-image fs-1"></i><p>DIAMOND 15</p></div></div><div class="card-body"><h5 class="card-title">DIAMOND 15</h5><p class="card-text-muted">Medium-size Gantry Center.</p></div></div></a>
                 </div>
                 <!-- DIAMOND 10 -->
                 <div class="col machine-col" data-name="diamond 10">
-                    <a href="https://gruppoparpas.com/en/products/diamond-linear-10/" class="card-link" target="_blank"><div class="machine-card"><div class="card-img-wrapper"><img src="https://gruppoparpas.com/wp-content/uploads/2024/10/DIAMOND-LINEAR_2024.webp" class="card-img-top" alt="Diamond 10" onerror="handleImageError(this, 'DIAMOND 10')"><div class="img-fallback"><i class="bi bi-image fs-1"></i><p>DIAMOND 10</p></div></div><div class="card-body"><h5 class="card-title">DIAMOND 10</h5><p class="card-text-muted">Smallest Gantry in the series.</p></div></div></a>
+                    <a href="https://gruppoparpas.com/en/products/diamond-linear-10/" class="card-link" target="_blank" rel="noopener noreferrer"><div class="machine-card"><div class="card-img-wrapper"><img src="https://gruppoparpas.com/wp-content/uploads/2024/10/DIAMOND-LINEAR_2024.webp" class="card-img-top" alt="Diamond 10" onerror="handleImageError(this, 'DIAMOND 10')"><div class="img-fallback"><i class="bi bi-image fs-1"></i><p>DIAMOND 10</p></div></div><div class="card-body"><h5 class="card-title">DIAMOND 10</h5><p class="card-text-muted">Smallest Gantry in the series.</p></div></div></a>
                 </div>
                 <!-- ESAGON -->
                 <div class="col machine-col" data-name="esagon linear">
-                    <a href="https://gruppoparpas.com/en/products/esagon-test/" class="card-link" target="_blank"><div class="machine-card"><div class="card-img-wrapper"><img src="https://gruppoparpas.com/wp-content/uploads/2025/08/ESAGON_2025.webp" class="card-img-top" alt="Esagon" onerror="handleImageError(this, 'ESAGON')"><div class="img-fallback"><i class="bi bi-image fs-1"></i><p>ESAGON LINEAR</p></div></div><div class="card-body"><h5 class="card-title">ESAGON LINEAR</h5><p class="card-text-muted">Parallel Kinematics Gantry.</p></div></div></a>
+                    <a href="https://gruppoparpas.com/en/products/esagon-test/" class="card-link" target="_blank" rel="noopener noreferrer"><div class="machine-card"><div class="card-img-wrapper"><img src="https://gruppoparpas.com/wp-content/uploads/2025/08/ESAGON_2025.webp" class="card-img-top" alt="Esagon" onerror="handleImageError(this, 'ESAGON')"><div class="img-fallback"><i class="bi bi-image fs-1"></i><p>ESAGON LINEAR</p></div></div><div class="card-body"><h5 class="card-title">ESAGON LINEAR</h5><p class="card-text-muted">Parallel Kinematics Gantry.</p></div></div></a>
                 </div>
             </div>
         </div>
@@ -449,35 +449,35 @@
             <div class="row row-cols-1 row-cols-md-2 row-cols-lg-3 g-4">
                 <!-- ROLLER MEGA -->
                 <div class="col machine-col" data-name="roller mega">
-                    <a href="https://gruppoparpas.com/en/products/roller-mega/" class="card-link" target="_blank"><div class="machine-card"><div class="card-img-wrapper"><img src="https://gruppoparpas.com/wp-content/uploads/2022/10/ROLLER-MEGA_2025.webp" class="card-img-top" alt="Roller Mega" onerror="handleImageError(this, 'ROLLER MEGA')"><div class="img-fallback"><i class="bi bi-image fs-1"></i><p>ROLLER MEGA</p></div></div><div class="card-body"><h5 class="card-title">ROLLER MEGA</h5><p class="card-text-muted">Largest format in the Roller series.</p></div></div></a>
+                    <a href="https://gruppoparpas.com/en/products/roller-mega/" class="card-link" target="_blank" rel="noopener noreferrer"><div class="machine-card"><div class="card-img-wrapper"><img src="https://gruppoparpas.com/wp-content/uploads/2022/10/ROLLER-MEGA_2025.webp" class="card-img-top" alt="Roller Mega" onerror="handleImageError(this, 'ROLLER MEGA')"><div class="img-fallback"><i class="bi bi-image fs-1"></i><p>ROLLER MEGA</p></div></div><div class="card-body"><h5 class="card-title">ROLLER MEGA</h5><p class="card-text-muted">Largest format in the Roller series.</p></div></div></a>
                 </div>
                 <!-- ROLLER XL -->
                 <div class="col machine-col" data-name="roller xl">
-                    <a href="https://gruppoparpas.com/en/products/roller-xl/" class="card-link" target="_blank"><div class="machine-card"><div class="card-img-wrapper"><img src="https://gruppoparpas.com/wp-content/uploads/2022/10/roller-xl-small.png" class="card-img-top" alt="Roller XL" onerror="handleImageError(this, 'ROLLER XL')"><div class="img-fallback"><i class="bi bi-image fs-1"></i><p>ROLLER XL</p></div></div><div class="card-body"><h5 class="card-title">ROLLER XL</h5><p class="card-text-muted">Extended Travel Roller.</p></div></div></a>
+                    <a href="https://gruppoparpas.com/en/products/roller-xl/" class="card-link" target="_blank" rel="noopener noreferrer"><div class="machine-card"><div class="card-img-wrapper"><img src="https://gruppoparpas.com/wp-content/uploads/2022/10/roller-xl-small.png" class="card-img-top" alt="Roller XL" onerror="handleImageError(this, 'ROLLER XL')"><div class="img-fallback"><i class="bi bi-image fs-1"></i><p>ROLLER XL</p></div></div><div class="card-body"><h5 class="card-title">ROLLER XL</h5><p class="card-text-muted">Extended Travel Roller.</p></div></div></a>
                 </div>
                 <!-- ROLLER -->
                 <div class="col machine-col" data-name="roller">
-                    <a href="https://gruppoparpas.com/en/products/roller/" class="card-link" target="_blank"><div class="machine-card"><div class="card-img-wrapper"><img src="https://gruppoparpas.com/wp-content/uploads/2022/10/roller-small.png" class="card-img-top" alt="Roller" onerror="handleImageError(this, 'ROLLER')"><div class="img-fallback"><i class="bi bi-image fs-1"></i><p>ROLLER</p></div></div><div class="card-body"><h5 class="card-title">ROLLER</h5><p class="card-text-muted">Fixed Portal with Rotary Table.</p></div></div></a>
+                    <a href="https://gruppoparpas.com/en/products/roller/" class="card-link" target="_blank" rel="noopener noreferrer"><div class="machine-card"><div class="card-img-wrapper"><img src="https://gruppoparpas.com/wp-content/uploads/2022/10/roller-small.png" class="card-img-top" alt="Roller" onerror="handleImageError(this, 'ROLLER')"><div class="img-fallback"><i class="bi bi-image fs-1"></i><p>ROLLER</p></div></div><div class="card-body"><h5 class="card-title">ROLLER</h5><p class="card-text-muted">Fixed Portal with Rotary Table.</p></div></div></a>
                 </div>
                 <!-- ACTIVE MEGA -->
                 <div class="col machine-col" data-name="active mega">
-                    <a href="https://gruppoparpas.com/en/products/active-mega/" class="card-link" target="_blank"><div class="machine-card"><div class="card-img-wrapper"><img src="https://gruppoparpas.com/wp-content/uploads/2022/10/ACTIVE-MEGA_2025.webp" class="card-img-top" alt="Active Mega" onerror="handleImageError(this, 'ACTIVE MEGA')"><div class="img-fallback"><i class="bi bi-image fs-1"></i><p>ACTIVE MEGA</p></div></div><div class="card-body"><h5 class="card-title">ACTIVE MEGA</h5><p class="card-text-muted">Larger format Active series.</p></div></div></a>
+                    <a href="https://gruppoparpas.com/en/products/active-mega/" class="card-link" target="_blank" rel="noopener noreferrer"><div class="machine-card"><div class="card-img-wrapper"><img src="https://gruppoparpas.com/wp-content/uploads/2022/10/ACTIVE-MEGA_2025.webp" class="card-img-top" alt="Active Mega" onerror="handleImageError(this, 'ACTIVE MEGA')"><div class="img-fallback"><i class="bi bi-image fs-1"></i><p>ACTIVE MEGA</p></div></div><div class="card-body"><h5 class="card-title">ACTIVE MEGA</h5><p class="card-text-muted">Larger format Active series.</p></div></div></a>
                 </div>
                 <!-- ACTIVE FIVE -->
                 <div class="col machine-col" data-name="active five">
-                    <a href="https://gruppoparpas.com/en/products/active-five/" class="card-link" target="_blank"><div class="machine-card"><div class="card-img-wrapper"><img src="https://gruppoparpas.com/wp-content/uploads/2022/10/ACTIVE-FIVE_2025.webp" class="card-img-top" alt="Active Five" onerror="handleImageError(this, 'ACTIVE FIVE')"><div class="img-fallback"><i class="bi bi-image fs-1"></i><p>ACTIVE FIVE</p></div></div><div class="card-body"><h5 class="card-title">ACTIVE FIVE</h5><p class="card-text-muted">Compact Fixed Portal.</p></div></div></a>
+                    <a href="https://gruppoparpas.com/en/products/active-five/" class="card-link" target="_blank" rel="noopener noreferrer"><div class="machine-card"><div class="card-img-wrapper"><img src="https://gruppoparpas.com/wp-content/uploads/2022/10/ACTIVE-FIVE_2025.webp" class="card-img-top" alt="Active Five" onerror="handleImageError(this, 'ACTIVE FIVE')"><div class="img-fallback"><i class="bi bi-image fs-1"></i><p>ACTIVE FIVE</p></div></div><div class="card-body"><h5 class="card-title">ACTIVE FIVE</h5><p class="card-text-muted">Compact Fixed Portal.</p></div></div></a>
                 </div>
                 <!-- ACTIVE FIVE LINEAR -->
                 <div class="col machine-col" data-name="active five linear">
-                    <a href="https://gruppoparpas.com/en/products/active-five-full-linear/" class="card-link" target="_blank"><div class="machine-card"><div class="card-img-wrapper"><img src="https://gruppoparpas.com/wp-content/uploads/2022/10/ACTIVE-FIVE-FL_2025.webp" class="card-img-top" alt="Active Linear" onerror="handleImageError(this, 'ACTIVE FIVE LINEAR')"><div class="img-fallback"><i class="bi bi-image fs-1"></i><p>ACTIVE FIVE LINEAR</p></div></div><div class="card-body"><h5 class="card-title">ACTIVE FIVE LINEAR</h5><p class="card-text-muted">Full Linear Motor Fixed Portal.</p></div></div></a>
+                    <a href="https://gruppoparpas.com/en/products/active-five-full-linear/" class="card-link" target="_blank" rel="noopener noreferrer"><div class="machine-card"><div class="card-img-wrapper"><img src="https://gruppoparpas.com/wp-content/uploads/2022/10/ACTIVE-FIVE-FL_2025.webp" class="card-img-top" alt="Active Linear" onerror="handleImageError(this, 'ACTIVE FIVE LINEAR')"><div class="img-fallback"><i class="bi bi-image fs-1"></i><p>ACTIVE FIVE LINEAR</p></div></div><div class="card-body"><h5 class="card-title">ACTIVE FIVE LINEAR</h5><p class="card-text-muted">Full Linear Motor Fixed Portal.</p></div></div></a>
                 </div>
                 <!-- ROLLER XL FULL LINEAR -->
                 <div class="col machine-col" data-name="roller xl full linear">
-                    <a href="https://gruppoparpas.com/en/products/roller-xl-full-linear/" class="card-link" target="_blank"><div class="machine-card"><div class="card-img-wrapper"><img src="https://gruppoparpas.com/wp-content/uploads/2022/10/ROLLER-XL_2025.webp" class="card-img-top" alt="Roller XL Linear" onerror="handleImageError(this, 'ROLLER XL LINEAR')"><div class="img-fallback"><i class="bi bi-image fs-1"></i><p>ROLLER XL LINEAR</p></div></div><div class="card-body"><h5 class="card-title">ROLLER XL LINEAR</h5><p class="card-text-muted">Roller XL with Linear Motors.</p></div></div></a>
+                    <a href="https://gruppoparpas.com/en/products/roller-xl-full-linear/" class="card-link" target="_blank" rel="noopener noreferrer"><div class="machine-card"><div class="card-img-wrapper"><img src="https://gruppoparpas.com/wp-content/uploads/2022/10/ROLLER-XL_2025.webp" class="card-img-top" alt="Roller XL Linear" onerror="handleImageError(this, 'ROLLER XL LINEAR')"><div class="img-fallback"><i class="bi bi-image fs-1"></i><p>ROLLER XL LINEAR</p></div></div><div class="card-body"><h5 class="card-title">ROLLER XL LINEAR</h5><p class="card-text-muted">Roller XL with Linear Motors.</p></div></div></a>
                 </div>
                 <!-- HSR -->
                 <div class="col machine-col" data-name="hsr">
-                    <a href="https://gruppoparpas.com/en/products/hsr/" class="card-link" target="_blank"><div class="machine-card"><div class="card-img-wrapper"><img src="https://gruppoparpas.com/wp-content/uploads/2025/08/HSR_2025.webp" class="card-img-top" alt="HSR" onerror="handleImageError(this, 'HSR')"><div class="img-fallback"><i class="bi bi-image fs-1"></i><p>HSR</p></div></div><div class="card-body"><h5 class="card-title">HSR</h5><p class="card-text-muted">High-Speed Precision Center / Grinding.</p></div></div></a>
+                    <a href="https://gruppoparpas.com/en/products/hsr/" class="card-link" target="_blank" rel="noopener noreferrer"><div class="machine-card"><div class="card-img-wrapper"><img src="https://gruppoparpas.com/wp-content/uploads/2025/08/HSR_2025.webp" class="card-img-top" alt="HSR" onerror="handleImageError(this, 'HSR')"><div class="img-fallback"><i class="bi bi-image fs-1"></i><p>HSR</p></div></div><div class="card-body"><h5 class="card-title">HSR</h5><p class="card-text-muted">High-Speed Precision Center / Grinding.</p></div></div></a>
                 </div>
             </div>
         </div>
@@ -488,10 +488,17 @@
             <div class="row row-cols-1 row-cols-md-2 row-cols-lg-3 g-4">
                 <!-- BF AERO -->
                 <div class="col machine-col" data-name="bf aero">
-                    <a href="https://gruppoparpas.com/en/products/bf-aero/" class="card-link" target="_blank"><div class="machine-card"><div class="card-img-wrapper"><img src="https://gruppoparpas.com/wp-content/uploads/2022/10/bf-aero-small.png" class="card-img-top" alt="BF Aero" onerror="handleImageError(this, 'BF AERO')"><div class="img-fallback"><i class="bi bi-image fs-1"></i><p>BF AERO</p></div></div><div class="card-body"><h5 class="card-title">BF AERO</h5><p class="card-text-muted">5-Axis Profiling Machine.</p></div></div></a>
+                    <a href="https://gruppoparpas.com/en/products/bf-aero/" class="card-link" target="_blank" rel="noopener noreferrer"><div class="machine-card"><div class="card-img-wrapper"><img src="https://gruppoparpas.com/wp-content/uploads/2022/10/bf-aero-small.png" class="card-img-top" alt="BF Aero" onerror="handleImageError(this, 'BF AERO')"><div class="img-fallback"><i class="bi bi-image fs-1"></i><p>BF AERO</p></div></div><div class="card-body"><h5 class="card-title">BF AERO</h5><p class="card-text-muted">5-Axis Profiling Machine.</p></div></div></a>
                 </div>
             </div>
         </div>
+    </div>
+
+    <div id="no-results-banner" class="text-center py-5 d-none" role="status" aria-live="polite">
+        <i class="bi bi-search fs-1 text-muted d-block mb-2" aria-hidden="true"></i>
+        <h3 class="h5 text-dark mb-1">No matching machines found</h3>
+        <p class="text-muted mb-3">Try clearing the search query or switching to Show All Machines.</p>
+        <button type="button" id="reset-filters-btn" class="btn btn-outline-secondary btn-sm">Reset Filters</button>
     </div>
 
 </div>
@@ -505,52 +512,82 @@
         const filterBtns = document.querySelectorAll('.filter-btn');
         const searchInput = document.getElementById('machine-search');
         const subCategories = document.querySelectorAll('.sub-category-section');
-        const allMachines = document.querySelectorAll('.machine-col');
+        const mainHeaders = document.querySelectorAll('.main-category-header');
+        const noResultsBanner = document.getElementById('no-results-banner');
+        const resetFiltersBtn = document.getElementById('reset-filters-btn');
 
-        // Filter Function
+        let activeFilter = 'all';
+
+        function applyFilters() {
+            const searchText = (searchInput.value || '').trim().toLowerCase();
+            let totalVisibleMachines = 0;
+
+            subCategories.forEach(cat => {
+                const matchesCategory = activeFilter === 'all' || cat.id === 'cat-' + activeFilter;
+                let visibleInCategory = 0;
+
+                const cards = cat.querySelectorAll('.machine-col');
+                cards.forEach(card => {
+                    const attrName = (card.getAttribute('data-name') || '').toLowerCase();
+                    const textContent = (card.textContent || '').toLowerCase();
+                    const matchesSearch = !searchText || attrName.includes(searchText) || textContent.includes(searchText);
+                    const isVisible = matchesCategory && matchesSearch;
+                    card.style.display = isVisible ? 'block' : 'none';
+                    if (isVisible) {
+                        visibleInCategory += 1;
+                    }
+                });
+
+                cat.style.display = visibleInCategory > 0 ? 'block' : 'none';
+                totalVisibleMachines += visibleInCategory;
+            });
+
+            mainHeaders.forEach(header => {
+                let sibling = header.nextElementSibling;
+                let hasVisibleSubCategory = false;
+                while (sibling && !sibling.classList.contains('main-category-header')) {
+                    if (sibling.classList.contains('sub-category-section') && sibling.style.display !== 'none') {
+                        hasVisibleSubCategory = true;
+                        break;
+                    }
+                    sibling = sibling.nextElementSibling;
+                }
+                header.style.display = hasVisibleSubCategory ? 'flex' : 'none';
+            });
+
+            if (noResultsBanner) {
+                noResultsBanner.classList.toggle('d-none', totalVisibleMachines > 0);
+            }
+        }
+
         filterBtns.forEach(btn => {
             btn.addEventListener('click', () => {
-                // Update active button
-                filterBtns.forEach(b => b.classList.remove('active'));
-                btn.classList.add('active');
-
-                const filterValue = btn.getAttribute('data-filter');
-
-                if (filterValue === 'all') {
-                    subCategories.forEach(cat => cat.style.display = 'block');
-                } else {
-                    subCategories.forEach(cat => {
-                        if (cat.id === 'cat-' + filterValue) {
-                            cat.style.display = 'block';
-                        } else {
-                            cat.style.display = 'none';
-                        }
-                    });
-                }
+                activeFilter = btn.getAttribute('data-filter') || 'all';
+                filterBtns.forEach(b => {
+                    const isCurrent = b === btn;
+                    b.classList.toggle('active', isCurrent);
+                    b.setAttribute('aria-pressed', isCurrent ? 'true' : 'false');
+                });
+                applyFilters();
             });
         });
 
-        // Search Function
-        searchInput.addEventListener('keyup', function() {
-            const searchText = this.value.toLowerCase();
+        searchInput.addEventListener('input', applyFilters);
 
-            if(searchText === '') {
-                document.querySelector('.filter-btn.active').click(); 
-                allMachines.forEach(card => card.style.display = 'block');
-                return;
-            }
-
-            subCategories.forEach(cat => cat.style.display = 'block'); // Show all cats to search inside
-            
-            allMachines.forEach(card => {
-                const name = card.getAttribute('data-name');
-                if(name.includes(searchText)) {
-                    card.style.display = 'block';
+        if (resetFiltersBtn) {
+            resetFiltersBtn.addEventListener('click', () => {
+                searchInput.value = '';
+                const showAllBtn = document.querySelector('.filter-btn[data-filter="all"]');
+                if (showAllBtn) {
+                    showAllBtn.click();
                 } else {
-                    card.style.display = 'none';
+                    activeFilter = 'all';
+                    applyFilters();
                 }
             });
-        });
+        }
+
+        applyFilters();
     });
 </script>
 
